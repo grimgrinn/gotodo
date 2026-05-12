@@ -1,19 +1,19 @@
 Приложение todo-list
 
-git
-golang
-rest-api
-postgresql
-миграции
-переменные окружения
-логгирование
-makefile
-docker + docker_compose
+- git
+- golang
+- rest-api
+- postgresql
+- миграции
+- переменные окружения
+- логгирование
+- makefile
+- docker + docker_compose
 
 features:
 1. добавление просмотр изменение ПОЛЬЗОВАТЕЛЕЙ в todo-листе
     - без авторизации
-    - упраление через cred rest api
+    - упраление через crud rest api
     - пользователя можно:
         - создавать
         - получать (одного\список с пагинацией)
